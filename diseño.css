@@ -183,8 +183,17 @@ footer {
 
 /* LOGO B1N4RY */
 .logo-desarrollador {
-    width: 45px;
-    height: 45px;
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    vertical-align: middle;
+    display: inline-block;
+    margin-left: 3px;
+}
+
+.logo-desarrollador2 {
+    width: 50px;
+    height: 50px;
     object-fit: contain;
     vertical-align: middle;
     display: inline-block;
